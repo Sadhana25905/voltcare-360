@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+<fullName>VR03_Technician_Same_Center</fullName>
+<active>true</active>
+<description>VR-03: the technician must belong to the same service centre as the case. Skipped for Bypass Validation.</description>
+<errorConditionFormula>AND(NOT($Permission.Bypass_Validation), NOT(ISBLANK(Technician__c)), NOT(ISBLANK(Case__r.Service_Center__c)), Technician__r.Service_Center__c &lt;&gt; Case__r.Service_Center__c)</errorConditionFormula>
+<errorDisplayField>Technician__c</errorDisplayField>
+<errorMessage>Choose a technician from the case's service centre.</errorMessage>
+</ValidationRule>

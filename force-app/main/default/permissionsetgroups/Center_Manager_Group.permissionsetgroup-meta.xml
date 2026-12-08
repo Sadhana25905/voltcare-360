@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSetGroup xmlns="http://soap.sforce.com/2006/04/metadata">
+<description>Bundles the permission sets a Center Manager needs.</description>
+<label>Center Manager Group</label>
+<permissionSets>Case_Management</permissionSets>
+<permissionSets>Service_Manager</permissionSets>
+</PermissionSetGroup>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+<description>Junction record: a spare part used on a service visit, with quantity and price at use.</description>
+<deploymentStatus>Deployed</deploymentStatus>
+<enableActivities>true</enableActivities>
+<enableReports>true</enableReports>
+<label>Part Usage</label>
+<nameField><label>Part Usage Number</label>
+<displayFormat>PU-{00000}</displayFormat>
+<type>AutoNumber</type>
+</nameField>
+<pluralLabel>Part Usages</pluralLabel>
+<sharingModel>ControlledByParent</sharingModel>
+</CustomObject>

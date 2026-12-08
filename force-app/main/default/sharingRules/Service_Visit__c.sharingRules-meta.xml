@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SharingRules xmlns="http://soap.sforce.com/2006/04/metadata">
+<sharingOwnerRules>
+<fullName>Telangana_Visits_To_Karnataka_Manager</fullName>
+<accessLevel>Edit</accessLevel>
+<description>Overflow support: visits owned by the Telangana Technician role are shared Read/Write with the Karnataka Center Manager role.</description>
+<label>Telangana Visits To Karnataka Manager</label>
+<sharedFrom><role>Technician_Telangana</role></sharedFrom>
+<sharedTo><role>Center_Manager_Karnataka</role></sharedTo>
+</sharingOwnerRules>
+</SharingRules>

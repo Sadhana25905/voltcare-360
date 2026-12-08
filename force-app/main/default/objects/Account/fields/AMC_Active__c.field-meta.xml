@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+<fullName>AMC_Active__c</fullName>
+<label>AMC Active</label>
+<description>AMC customer flag used by the service charge rules.</description>
+<inlineHelpText>Tick when the customer has an active Annual Maintenance Contract. AMC customers pay no visit fee.</inlineHelpText>
+<defaultValue>false</defaultValue>
+<type>Checkbox</type>
+</CustomField>

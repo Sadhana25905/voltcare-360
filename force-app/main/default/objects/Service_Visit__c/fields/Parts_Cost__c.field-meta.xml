@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+<fullName>Parts_Cost__c</fullName>
+<label>Parts Cost</label>
+<inlineHelpText>Total cost of the parts used on this visit (roll-up of part usage line totals).</inlineHelpText>
+<summaryForeignKey>Part_Usage__c.Service_Visit__c</summaryForeignKey>
+<summarizedField>Part_Usage__c.Line_Total__c</summarizedField>
+<summaryOperation>sum</summaryOperation>
+<type>Summary</type>
+</CustomField>

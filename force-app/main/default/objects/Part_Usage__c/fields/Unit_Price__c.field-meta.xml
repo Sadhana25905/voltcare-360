@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+<fullName>Unit_Price__c</fullName>
+<label>Unit Price at Use</label>
+<inlineHelpText>Price of one unit when it was used. Copied from the spare part so later price changes do not change history.</inlineHelpText>
+<precision>12</precision>
+<scale>2</scale>
+<required>false</required>
+<type>Currency</type>
+</CustomField>

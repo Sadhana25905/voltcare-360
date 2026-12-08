@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+<fullName>Under_Warranty__c</fullName>
+<label>Under Warranty</label>
+<inlineHelpText>Ticked while the product is inside its 12-month warranty.</inlineHelpText>
+<formula>AND(NOT(ISBLANK(Purchase_Date__c)), TODAY() &lt;= ADDMONTHS(Purchase_Date__c, 12))</formula><formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs><type>Checkbox</type>
+</CustomField>

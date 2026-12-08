@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+<fullName>Case_Age_Days__c</fullName>
+<label>Case Age (Days)</label>
+<inlineHelpText>Days since the case was created. For closed cases, days from creation to closing.</inlineHelpText>
+<formula>IF(IsClosed, DATEVALUE(ClosedDate) - DATEVALUE(CreatedDate), TODAY() - DATEVALUE(CreatedDate))</formula><formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs><precision>18</precision><scale>0</scale>
+<type>Number</type>
+</CustomField>

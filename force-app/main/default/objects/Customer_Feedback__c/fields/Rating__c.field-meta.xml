@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+<fullName>Rating__c</fullName>
+<label>Rating</label>
+<inlineHelpText>Rating from 1 (poor) to 5 (excellent).</inlineHelpText>
+<precision>8</precision>
+<scale>0</scale>
+<required>true</required>
+<type>Number</type>
+</CustomField>

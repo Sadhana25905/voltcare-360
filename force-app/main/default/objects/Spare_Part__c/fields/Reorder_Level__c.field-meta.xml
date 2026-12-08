@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+<fullName>Reorder_Level__c</fullName>
+<label>Reorder Level</label>
+<inlineHelpText>When available stock falls to this number, a restock task is created.</inlineHelpText>
+<precision>8</precision>
+<scale>0</scale>
+<required>true</required>
+<type>Number</type>
+</CustomField>

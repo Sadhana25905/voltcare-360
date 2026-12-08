@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ApprovalProcess xmlns="http://soap.sforce.com/2006/04/metadata">
+<active>true</active>
+<allowRecall>true</allowRecall>
+<allowedSubmitters><type>allInternalUsers</type></allowedSubmitters>
+<approvalPageFields><field>CaseNumber</field><field>Subject</field><field>Goodwill_Amount__c</field><field>Goodwill_Reason__c</field></approvalPageFields>
+<approvalStep><allowDelegate>false</allowDelegate><assignedApprover><approver><name>testa.voltcare.23ee140@example.com</name><type>user</type></approver><whenMultipleApprovers>FirstResponse</whenMultipleApprovers></assignedApprover><label>Center Manager approval</label><name>Center_Manager_Approval</name><rejectBehavior><type>RejectRequest</type></rejectBehavior></approvalStep>
+<enableMobileDeviceAccess>false</enableMobileDeviceAccess>
+<entryCriteria><criteriaItems><field>Case.Goodwill_Amount__c</field><operation>greaterThan</operation><value>0</value></criteriaItems><criteriaItems><field>Case.Goodwill_Amount__c</field><operation>lessOrEqual</operation><value>15000</value></criteriaItems></entryCriteria>
+<finalApprovalActions><action><name>Goodwill_Approved</name><type>FieldUpdate</type></action></finalApprovalActions>
+<finalApprovalRecordLock>false</finalApprovalRecordLock>
+<finalRejectionActions><action><name>Goodwill_Rejected</name><type>FieldUpdate</type></action></finalRejectionActions>
+<finalRejectionRecordLock>false</finalRejectionRecordLock>
+<initialSubmissionActions><action><name>Goodwill_Pending</name><type>FieldUpdate</type></action></initialSubmissionActions>
+<label>Goodwill Approval Manager</label>
+<processOrder>1</processOrder>
+<recordEditability>AdminOnly</recordEditability>
+<showApprovalHistory>true</showApprovalHistory>
+</ApprovalProcess>

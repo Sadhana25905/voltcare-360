@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+<fullName>Quantity_Used__c</fullName>
+<label>Quantity Used</label>
+<inlineHelpText>Total quantity used on all service visits (roll-up).</inlineHelpText>
+<summaryForeignKey>Part_Usage__c.Spare_Part__c</summaryForeignKey>
+<summarizedField>Part_Usage__c.Quantity__c</summarizedField>
+<summaryOperation>sum</summaryOperation>
+<type>Summary</type>
+</CustomField>

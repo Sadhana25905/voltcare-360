@@ -1,0 +1,22 @@
+<template>
+    <lightning-card title="Technician Workload" icon-name="standard:team_member">
+        <lightning-button slot="actions" label="Refresh" icon-name="utility:refresh" onclick={handleRefresh}></lightning-button>
+        <div class="slds-p-horizontal_medium">
+            <template if:true={hasRows}>
+                <lightning-datatable
+                    key-field="technicianId"
+                    data={rows}
+                    columns={columns}
+                    hide-checkbox-column
+                    show-row-number-column>
+                </lightning-datatable>
+            </template>
+            <template if:true={isEmpty}>
+                <p class="slds-text-color_weak">No active technicians found.</p>
+            </template>
+            <template if:true={error}>
+                <p class="slds-text-color_error">{error}</p>
+            </template>
+        </div>
+    </lightning-card>
+</template>

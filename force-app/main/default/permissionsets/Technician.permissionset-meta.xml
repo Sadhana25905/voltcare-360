@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+<description>Performs visits and records parts</description>
+<fieldPermissions><editable>false</editable><field>Part_Usage__c.Line_Total__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>false</editable><field>Service_Center__c.Active__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>false</editable><field>Service_Center__c.Manager__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>false</editable><field>Service_Visit__c.Parts_Cost__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>false</editable><field>Service_Visit__c.Service_Charge__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Service_Visit__c.Status__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Service_Visit__c.Technician__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Service_Visit__c.Visit_Date__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Service_Visit__c.Visit_Notes__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>false</editable><field>Spare_Part__c.Available_Stock__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>false</editable><field>Spare_Part__c.Low_Stock__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>false</editable><field>Spare_Part__c.Product_Category__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>false</editable><field>Spare_Part__c.Quantity_Used__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>false</editable><field>Technician__c.Active__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>false</editable><field>Technician__c.Skills__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>false</editable><field>Technician__c.User__c</field><readable>true</readable></fieldPermissions>
+<hasActivationRequired>false</hasActivationRequired>
+<label>Technician</label>
+<objectPermissions><allowCreate>true</allowCreate><allowDelete>false</allowDelete><allowEdit>true</allowEdit><allowRead>true</allowRead><modifyAllRecords>false</modifyAllRecords><object>Part_Usage__c</object><viewAllRecords>false</viewAllRecords></objectPermissions>
+<objectPermissions><allowCreate>false</allowCreate><allowDelete>false</allowDelete><allowEdit>false</allowEdit><allowRead>true</allowRead><modifyAllRecords>false</modifyAllRecords><object>Service_Center__c</object><viewAllRecords>false</viewAllRecords></objectPermissions>
+<objectPermissions><allowCreate>false</allowCreate><allowDelete>false</allowDelete><allowEdit>true</allowEdit><allowRead>true</allowRead><modifyAllRecords>false</modifyAllRecords><object>Service_Visit__c</object><viewAllRecords>false</viewAllRecords></objectPermissions>
+<objectPermissions><allowCreate>false</allowCreate><allowDelete>false</allowDelete><allowEdit>false</allowEdit><allowRead>true</allowRead><modifyAllRecords>false</modifyAllRecords><object>Spare_Part__c</object><viewAllRecords>false</viewAllRecords></objectPermissions>
+<objectPermissions><allowCreate>false</allowCreate><allowDelete>false</allowDelete><allowEdit>false</allowEdit><allowRead>true</allowRead><modifyAllRecords>false</modifyAllRecords><object>Technician__c</object><viewAllRecords>false</viewAllRecords></objectPermissions>
+<tabSettings><tab>Part_Usage__c</tab><visibility>Visible</visibility></tabSettings>
+<tabSettings><tab>Service_Center__c</tab><visibility>Visible</visibility></tabSettings>
+<tabSettings><tab>Service_Visit__c</tab><visibility>Visible</visibility></tabSettings>
+<tabSettings><tab>Spare_Part__c</tab><visibility>Visible</visibility></tabSettings>
+<tabSettings><tab>Technician__c</tab><visibility>Visible</visibility></tabSettings>
+</PermissionSet>

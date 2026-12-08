@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+<fullName>Under_Warranty__c</fullName>
+<label>Under Warranty</label>
+<description>True while TODAY() is on or before the warranty end date.</description>
+<inlineHelpText>Calculated: ticked while the warranty end date has not passed. Never ticked when the date is blank.</inlineHelpText>
+<formula>AND(NOT(ISBLANK(Warranty_End_Date__c)), Warranty_End_Date__c &gt;= TODAY())</formula><formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+<type>Checkbox</type>
+</CustomField>

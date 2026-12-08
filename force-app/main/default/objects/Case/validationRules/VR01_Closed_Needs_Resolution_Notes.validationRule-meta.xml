@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+<fullName>VR01_Closed_Needs_Resolution_Notes</fullName>
+<active>true</active>
+<description>VR-01: a case cannot be closed without Resolution Notes. Skipped for Bypass Validation.</description>
+<errorConditionFormula>AND(NOT($Permission.Bypass_Validation), OR(ISNEW(), ISCHANGED(Status)), ISPICKVAL(Status, "Closed"), ISBLANK(Resolution_Notes__c))</errorConditionFormula>
+<errorDisplayField>Resolution_Notes__c</errorDisplayField>
+<errorMessage>Enter Resolution Notes before closing the case.</errorMessage>
+</ValidationRule>

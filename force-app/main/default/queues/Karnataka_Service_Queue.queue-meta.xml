@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Queue xmlns="http://soap.sforce.com/2006/04/metadata">
+<doesSendEmailToMembers>false</doesSendEmailToMembers>
+<name>Karnataka Service Queue</name>
+<queueMembers><roles><role>Center_Manager_Karnataka</role></roles></queueMembers>
+<queueSobject><sobjectType>Case</sobjectType></queueSobject>
+</Queue>

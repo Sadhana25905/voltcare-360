@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+<description>One visit by a technician to a customer for a case.</description>
+<deploymentStatus>Deployed</deploymentStatus>
+<enableActivities>true</enableActivities>
+<enableSearch>true</enableSearch>
+    <enableReports>true</enableReports>
+<label>Service Visit</label>
+<nameField><label>Service Visit Number</label>
+<displayFormat>SV-{00000}</displayFormat>
+<type>AutoNumber</type>
+</nameField>
+<pluralLabel>Service Visits</pluralLabel>
+<sharingModel>Read</sharingModel>
+</CustomObject>

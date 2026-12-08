@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+<fullName>Billable__c</fullName>
+<label>Billable</label>
+<inlineHelpText>Ticked when the customer must pay, that is when the product is out of warranty.</inlineHelpText>
+<defaultValue>false</defaultValue>
+<type>Checkbox</type>
+</CustomField>

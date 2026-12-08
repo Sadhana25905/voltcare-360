@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ReportType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <baseObject>Spare_Part__c</baseObject>
+    <category>other</category>
+    <deployed>true</deployed>
+    <description>VoltCare Spare Parts for VoltCare reports</description>
+    <label>VoltCare Spare Parts</label>
+    <sections><columns><checkedByDefault>true</checkedByDefault><field>Name</field><table>Spare_Part__c</table></columns><columns><checkedByDefault>true</checkedByDefault><field>Part_Code__c</field><table>Spare_Part__c</table></columns><columns><checkedByDefault>true</checkedByDefault><field>Product_Category__c</field><table>Spare_Part__c</table></columns><columns><checkedByDefault>true</checkedByDefault><field>Available_Stock__c</field><table>Spare_Part__c</table></columns><columns><checkedByDefault>true</checkedByDefault><field>Reorder_Level__c</field><table>Spare_Part__c</table></columns><columns><checkedByDefault>true</checkedByDefault><field>Low_Stock__c</field><table>Spare_Part__c</table></columns><masterLabel>VoltCare Spare Parts</masterLabel></sections>
+</ReportType>

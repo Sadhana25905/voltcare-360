@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+<fullName>Case__c</fullName>
+<label>Case</label>
+<inlineHelpText>Case the customer is rating.</inlineHelpText>
+<referenceTo>Case</referenceTo>
+<relationshipName>Customer_Feedback</relationshipName>
+<type>Lookup</type>
+</CustomField>
